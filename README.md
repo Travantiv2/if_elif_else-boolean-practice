@@ -33,7 +33,7 @@ The program should:
 This project introduces the use of Boolean logic to evaluate multiple conditions simultaneously. It demonstrates how logical operators can be used to make decisions based on more than one piece of information.
 
 ## 📈 Project Status
-In Progress
+Done
 
 ## 🛠️ Language
 Python
